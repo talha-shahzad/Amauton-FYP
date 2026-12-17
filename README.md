@@ -1,5 +1,5 @@
 # Amauton  
-*Streamlining Amazon Seller Operations Through Advanced Automation and AI* :contentReference[oaicite:0]{index=0}  
+*Streamlining Amazon Seller Operations Through Advanced Automation and AI*  
 
 <img width="1920" height="1080" alt="Amauton" src="https://github.com/user-attachments/assets/b479f2cd-2d48-4033-92ee-e8808fd74c63" />
 
